@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Watch Products</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: #fff;
+    }
+
+    h1 {
+      text-align: center;
+      margin-top: 20px;
+      color: #facc15;
+    }
+
+    .filter-buttons {
+      text-align: center;
+      margin: 20px 0;
+    }
+
+    .filter-buttons button {
+      padding: 10px 20px;
+      margin: 5px;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      background: #facc15;
+      color: #111;
+      font-weight: bold;
+    }
+
+    .filter-buttons button:hover {
+      background: #fff;
+      color: #111;
+    }
+
+    .products-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .product-card {
+      background: #1a1a1a;
+      padding: 15px;
+      border-radius: 12px;
+      border: 1px solid #333;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .product-card:hover {
+      transform: scale(1.03);
+      border-color: #facc15;
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .product-name {
+      font-size: 18px;
+      margin: 10px 0 5px;
+      font-weight: bold;
+    }
+
+    .product-brand {
+      color: #ccc;
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+
+    .price {
+      color: #facc15;
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .btn {
+      background: transparent;
+      border: 1px solid #facc15;
+      padding: 8px 15px;
+      border-radius: 20px;
+      cursor: pointer;
+      color: #facc15;
+    }
+
+    .btn:hover {
+      background: #facc15;
+      color: #111;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Watch Products</h1>
+
+  <!-- Filter Buttons -->
+  <div class="filter-buttons">
+    <button onclick="filterProducts('all')">All</button>
+    <button onclick="filterProducts('brand')">Brand Watches</button>
+    <button onclick="filterProducts('expensive')">Expensive Watches</button>
+  </div>
+
+  <!-- Products Section -->
+  <div class="products-container" id="productGrid">
+
+    <!-- Brand Watches -->
+    <div class="product-card" data-category="brand">
+      <img src="https://rukminim2.flixcart.com/image/480/640/xif0q/watch/h/n/w/-original-imahgfbgsjb7nhqd.jpeg?q=90">
+      <div class="product-brand">Fastrack</div>
+      <div class="product-name">Fastrack Urban Classic</div>
+      <div class="price">₹25,000</div>
+      <button class="btn">Buy Now</button>
+    </div>
+
+    <div class="product-card" data-category="brand">
+      <img src="https://www.tata.com/content/dam/tata/images/newsroom/heritage/mobile/titanedge_banner_mobile_320x568.jpg">
+      <div class="product-brand">Titan</div>
+      <div class="product-name">Titan Slim Edge</div>
+      <div class="price">₹32,000</div>
+      <button class="btn">Buy Now</button>
+    </div>
+
+    <div class="product-card" data-category="brand">
+      <img src="https://www.casio.com/content/dam/casio/global/watch/g_shock/full-metal/gm-b2100/thumb.jpg">
+      <div class="product-brand">Casio</div>
+      <div class="product-name">Casio G-Shock Steel</div>
+      <div class="price">₹45,000</div>
+      <button class="btn">Buy Now</button>
+    </div>
+
+    <div class="product-card" data-category="brand">
+      <img src="https://static.helioswatchstore.com/media/catalog/product/a/2/a2318-ms_1_7.jpg">
+      <div class="product-brand">Amazfit</div>
+      <div class="product-name">Amazfit</div>
+      <div class="price">₹49,000</div>
+      <button class="btn">Buy Now</button>
+    </div>
+
+     <div class="product-card" data-category="brand">
+      <img src="https://static.helioswatchstore.com/media/catalog/product/g/w/gw0853g3_10.jpg">
+      <div class="product-brand">Guess</div>
+      <div class="product-name">Guess</div>
+      <div class="price">₹20,000</div>
+      <button class="btn">Buy Now</button>
+    </div>
+
+    <div class="product-card" data-category="brand">
+      <img src="https://static.helioswatchstore.com/media/catalog/product/a/i/aiagw269007w_1_1.jpg">
+      <div class="product-brand">Aigner</div>
+      <div class="product-name">Aigner</div>
+      <div class="price">₹62,000</div>
+      <button class="btn">Buy Now</button>
+    </div>
+
+    <div class="product-card" data-category="brand">
+      <img src="https://m.media-amazon.com/images/I/61UL5HZ6TOL._SY679_.jpg">
+      <div class="product-brand">Seiko Stainless Steel</div>
+      <div class="product-name">Seiko Stainless Steel</div>
+      <div class="price">₹30,000</div>
+      <button class="btn">Buy Now</button>
+    </div>
+
+     <div class="product-card" data-category="brand">
+      <img src="https://m.media-amazon.com/images/I/71qXVsMbq3L._SX522_.jpg">
+      <div class="product-brand">Kenneth Cole Automatic Gun Round Dial</div>
+      <div class="product-name">Kenneth Cole Automatic Gun Round Dial</div>
+      <div class="price">₹25,000</div>
+      <button class="btn">Buy Now</button>
+    </div>
+
+     <div class="product-card" data-category="brand">
+      <img src="https://m.media-amazon.com/images/I/61U0GgtHLWL._SX679_.jpg">
+      <div class="product-brand">Giordano Analog</div>
+      <div class="product-name">Giordano Analog</div>
+      <div class="price">₹15,000</div>
+      <button class="btn">Buy Now</button>
+    </div>
+
+    <div class="product-card" data-category="brand">
+      <img src="https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw8bafb465/images/Helios/Catalog/TH1792083_1.jpg?sw=800&sh=800">
+      <div class="product-brand">Tommy hilfigerr</div>
+      <div class="product-name">Tommy hilfiger</div>
+      <div class="price">₹25,000</div>
+      <button class="btn">Buy Now</button>
+    </div>
+
+    <!-- Expensive Watches -->
+    <div class="product-card" data-category="expensive">
+      <img src="https://cdn.luxepolis.com/media/catalog/product/cache/aaab540b5c632da84433ce7c1fddc5cf/r/o/rowt2885-1.webp">
+      <div class="product-brand">Rolex</div>
+      <div class="product-name">Rolex Submariner</div>
+      <div class="price">₹2,50,000</div>
+      <button class="btn">Buy Now</button>
+    </div>
+
+    <div class="product-card" data-category="expensive">
+      <img src="https://images.secondmovement.com/media/catalog/product/cache/105b3c9229095e8c1e373d2e9464b4da/o/m/omega-seamaster-232-32-46-51-01-003-powg12a-multiple-2.jpg">
+      <div class="product-brand">Omega</div>
+      <div class="product-name">Omega Seamaster</div>
+      <div class="price">₹3,50,000</div>
+      <button class="btn">Buy Now</button>
+    </div>
+
+    <div class="product-card" data-category="expensive">
+      <img src="https://www.tagheuer.com/on/demandware.static/-/Sites-tagheuer-master/default/dw57beb366/TAG_Heuer_Carrera/CBS2219.FC6607/CBS2219.FC6607_USP2.jpg">
+      <div class="product-brand">TAG Heuer</div>
+      <div class="product-name">TAG Heuer Carrera</div>
+      <div class="price">₹5,00,000</div>
+      <button class="btn">Buy Now</button>
+    </div>
+
+    <div class="product-card" data-category="expensive">
+      <img src="https://m.media-amazon.com/images/I/71l9AlxJL+L._SX522_.jpg">
+      <div class="product-brand">Atowak</div>
+      <div class="product-name">Atowak</div>
+      <div class="price">₹1,88,925</div>
+      <button class="btn">Buy Now</button>
+    </div>
+
+    <div class="product-card" data-category="expensive">
+      <img src="https://m.media-amazon.com/images/I/51E3MKlk89L._SX679_.jpg">
+      <div class="product-brand">Victorinox</div>
+      <div class="product-name">Victorinox</div>
+      <div class="price">₹1,11,240</div>
+      <button class="btn">Buy Now</button>
+    </div>
+
+  </div>
+
+  <!-- Script for Filtering -->
+  <script>
+    function filterProducts(category) {
+      let cards = document.querySelectorAll(".product-card");
+
+      cards.forEach(card => {
+        if (category === "all" || card.dataset.category === category) {
+          card.style.display = "block";
+        } else {
+          card.style.display = "none";
+        }
+      });
+    }
+  </script>
+
+</body>
+</html>
